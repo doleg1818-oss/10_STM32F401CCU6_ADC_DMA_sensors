@@ -1,0 +1,6 @@
+../Core/Src/sensor_manager.c:11:6:sensor_maneger_init	24	static
+../Core/Src/sensor_manager.c:23:6:sensor_manager_add	16	static
+../Core/Src/sensor_manager.c:37:6:sensor_manager_init_all	24	static
+../Core/Src/sensor_manager.c:48:6:sensor_manager_read_all	24	static
+../Core/Src/sensor_manager.c:59:12:sensor_manager_get	16	static
+../Core/Src/sensor_manager.c:71:8:sensor_manager_counter	16	static

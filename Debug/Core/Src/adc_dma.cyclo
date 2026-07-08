@@ -1,0 +1,6 @@
+../Core/Src/adc_dma.c:17:17:calculate_average	2
+../Core/Src/adc_dma.c:26:6:adc_dma_start	1
+../Core/Src/adc_dma.c:31:6:adc_dma_proses_hapf_buffer	1
+../Core/Src/adc_dma.c:36:6:adc_dma_process_fill_buffer	1
+../Core/Src/adc_dma.c:42:6:adc_dma_has_new_average	1
+../Core/Src/adc_dma.c:46:10:adc_dma_get_average	1

@@ -1,0 +1,2 @@
+../Core/Src/uart_app.c:14:6:uart_app_send	3
+../Core/Src/uart_app.c:22:6:uart_app_send_string	2
